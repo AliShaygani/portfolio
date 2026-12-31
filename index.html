@@ -6,7 +6,7 @@
     <title>Ali Shaygani - Portfolio</title>
 
     <!-- Description and link preview (LinkedIn, email, messages) -->
-    <meta name="description" content="Ali Shaygani, Mechanical Designer. SolidWorks, GD&amp;T and FEA projects: sheet-metal wall bracket, pressure vessel, manual water pump, butterfly valve and metal sheet cutter.">
+    <meta name="description" content="Ali Shaygani, Mechanical Designer. SolidWorks, GD&amp;T and FEA projects: planetary torque multiplier, sheet-metal wall bracket, pressure vessel, manual water pump, butterfly valve and metal sheet cutter.">
     <meta property="og:type" content="website">
     <meta property="og:title" content="Ali Shaygani | Mechanical Designer Portfolio">
     <meta property="og:description" content="SolidWorks, GD&amp;T and FEA projects, from requirements and concepts to analysis and manufacturing drawings.">
@@ -474,6 +474,37 @@ footer a:hover {
     <h2>Projects</h2>
     
     <div class="projects-container">
+
+        <!-- Planetary Torque Multiplier -->
+        <div class="project">
+            <h3>Planetary Torque Multiplier (2,000 N·m)</h3>
+            <p><span class="label">Overview</span>
+Designed a hand torque multiplier that turns about 140 N·m on a 1/2" torque wrench into 2,000 N·m on a 1" square drive, through a two-stage planetary gearbox (18.46:1, three planets per stage) in a Ø97.66 × 178 mm body weighing 5.44 kg. Took it from 28 requirements to released drawings with GD&amp;T, FEA, a DFMEA and a cost estimate.
+
+<span class="label">Responsibilities</span>
+✅ Set 28 requirements from a benchmark of six commercial torque multipliers.<br>
+✅ Modeled the 29-item assembly in SolidWorks: profile-shifted involute gears, carriers, housings, ratchet and reaction plate.<br>
+✅ Ran SolidWorks Simulation studies on the input shaft, carrier and sun wind-up, output square, lower housing and reaction plate, checked against hand calculations.<br>
+✅ Released the assembly drawing (TM-100) and four detail drawings with GD&amp;T per ASME Y14.5-2018.<br>
+✅ Closed the design with a verification matrix, DFMEA, DFM review and costed BOM.
+
+<span class="label">Tools &amp; Methods</span>
+🛠️ SolidWorks (Part, Assembly &amp; Drawings) | SolidWorks Simulation (Static &amp; Contact FEA) | GD&amp;T | Tolerance Stack-up | DFMEA | ISO 6336 gear rating and tooth profiles in AI-assisted Python scripts, checked against hand calculations and FEA
+
+<span class="label">Results &amp; Impact</span>
+⚙️ FEA found two weak spots: resizing the input shaft raised its FoS from 1.40 to 1.71, and widening the reaction arm from 60 to 76 mm, after the study showed the slave block rocking in its slot, raised the plate's FoS from 1.17 to 2.0.<br>
+⚙️ Carrier and sun wind-up from FEA (65 and 92 µm across the planet face) was corrected with flank lead slopes, cutting the gear face load factor from 2.02 to 1.33. Mass cut from 6.31 to 5.44 kg (−14%) to meet the 5.5 kg limit.<br>
+⚙️ Verified against all 28 requirements: 15 pass, 7 partial, 5 open until a prototype is tested, 1 fail (cost).<br>
+🔍 Next steps: test a prototype to confirm the torque factor (about 14.4:1 predicted against a 15:1 ±4% target), and bring the estimated cost of about CAD 2,200 down toward the CAD 400 target; the six gear parts are half of it.</p>
+            <div class="project-media">
+                <img loading="lazy" src="torque_iso.png" alt="Planetary Torque Multiplier Isometric View">
+                <img loading="lazy" src="torque_exploded.png" alt="Planetary Torque Multiplier Exploded View">
+                <img loading="lazy" class="wide" src="torque_section.png" alt="Planetary Torque Multiplier Assembly Drawing TM-100, Section A-A">
+                <img loading="lazy" class="wide" src="torque_planet_drawing.png" alt="Stage 2 Planet Gear Detail Drawing TM-101 with Gear Data and GD&amp;T">
+                <img loading="lazy" src="torque_fea_plate_60mm.png" alt="Reaction Plate FEA von Mises Stress, 60 mm Arm, Before the Fix">
+                <img loading="lazy" src="torque_fea_plate_76mm.png" alt="Reaction Plate FEA von Mises Stress, 76 mm Arm, After the Fix">
+            </div>
+        </div>
 
         <!-- Enclosure Wall Bracket -->
         <div class="project">
